@@ -109,7 +109,7 @@ filing_date,trade_date,ticker,issuer,insider,role,shares,price,value_usd,plan_10
 2026-03-03,2026-02-27,AUPH,Aurinia Pharmaceuticals Inc.,Tang Kevin,Director,300000,13.9,4170000,not_checked,https://www.sec.gov/Archives/edgar/data/1600620/000117857926000001/0001178579-26-000001-index.htm
 2026-03-03,2026-02-27,SABR,Sabre Corp,Constellation Software Inc,10% owner,10634702,1.1605,12341571.67,not_checked,https://www.sec.gov/Archives/edgar/data/1597033/000092189526000590/0000921895-26-000590-index.htm
 2026-03-03,2026-03-02,AGL,"agilon health, inc.",Shaker Benjamin,Chief Markets Officer,500000,0.6021,301050,not_checked,https://www.sec.gov/Archives/edgar/data/1831097/000162828026014064/0001628280-26-014064-index.htm
-2026-03-03,2026-02-27,PBI,Pitney Bowes Inc /De/,Brimm Peter C,Director,4000,10.785,43140,not_checked,https://www.sec.gov/Archives/edgar/data/78814/000208058826000003/0002080588-26-000003-index.htm
+2026-03-03,2026-02-27,PBI,Pitney Bowes Inc,Brimm Peter C,Director,4000,10.785,43140,not_checked,https://www.sec.gov/Archives/edgar/data/78814/000208058826000003/0002080588-26-000003-index.htm
 2026-03-03,2026-03-02,FRSH,Freshworks Inc.,Woodside Dennis,"CEO, Director",125000,7.95,993750,not_checked,https://www.sec.gov/Archives/edgar/data/1544522/000154452226000040/0001544522-26-000040-index.htm
 2026-03-03,2026-03-03,CABO,"Cable One, Inc.",Koetje Todd M,CFO,998,100.16,99959.68,not_checked,https://www.sec.gov/Archives/edgar/data/1632127/000188279826000006/0001882798-26-000006-index.htm
 2026-03-03,2026-03-02,SJM,J M SMUCKER Co,Amin Tarang,Director,880,113.41,99800.8,not_checked,https://www.sec.gov/Archives/edgar/data/91419/000009141926000021/0000091419-26-000021-index.htm
@@ -136,7 +136,7 @@ filing_date,trade_date,ticker,issuer,insider,role,shares,price,value_usd,plan_10
 2026-03-03,2026-03-02,EOSE,"Eos Energy Enterprises, Inc.",Mastrangelo Joe,"CEO, Director",60000,5.75,345000,not_checked,https://www.sec.gov/Archives/edgar/data/1805077/000162828026013586/0001628280-26-013586-index.htm
 2026-03-03,2026-03-02,PENN,"PENN Entertainment, Inc.",Scaccetti Jane,Director,8000,15.09,120720,not_checked,https://www.sec.gov/Archives/edgar/data/921738/000119312526086792/0001193125-26-086792-index.htm
 2026-03-03,2026-03-02,FBLG,"FibroBiologics, Inc.",Davis Jason,CFO,70000,0.4139,28973,not_checked,https://www.sec.gov/Archives/edgar/data/1958777/000149315226008646/0001493152-26-008646-index.htm
-2026-03-03,2026-03-02,RDZN,Roadzen Inc.,Malhotra Rohan,"See Remarks, Director, 10% owner",19085,1.37,26146.45,not_checked,https://www.sec.gov/Archives/edgar/data/1868640/000149315226008645/0001493152-26-008645-index.htm
+2026-03-03,2026-03-02,RDZN,Roadzen Inc.,Malhotra Rohan,"Officer, Director, 10% owner",19085,1.37,26146.45,not_checked,https://www.sec.gov/Archives/edgar/data/1868640/000149315226008645/0001493152-26-008645-index.htm
 2026-03-03,2026-02-27,MTDR,Matador Resources Co,Foran Joseph Wm,"CEO, Director",468,49.78,23297.04,not_checked,https://www.sec.gov/Archives/edgar/data/1520006/000162828026013555/0001628280-26-013555-index.htm
 2026-03-02,2026-03-02,DLPN,"Dolphin Entertainment, Inc.",O'Dowd William IV,"CEO, Director",3100,1.61,4991,checked,https://www.sec.gov/Archives/edgar/data/1282224/000107997326000272/0001079973-26-000272-index.htm
 2026-03-02,2026-03-02,IDYA,"IDEAYA Biosciences, Inc.",Stein Jeffrey,Director,50000,32.9578,1647890,not_checked,https://www.sec.gov/Archives/edgar/data/1676725/000161071726000078/0001610717-26-000078-index.htm
