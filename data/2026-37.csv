@@ -1,7 +1,7 @@
 filing_date,trade_date,ticker,issuer,insider,role,shares,price,value_usd,plan_10b5_1,sec_url
 2026-09-11,2026-09-09,MGX,"Metagenomi Therapeutics, Inc.",Reid Laurence,Director,19883,1.17,23263.11,not_checked,https://www.sec.gov/Archives/edgar/data/1785279/000119312526389550/0001193125-26-389550-index.htm
-2026-09-11,2026-09-11,PVH,Pvh Corp. /De/,Larsson Stefan,"CEO, Director",14179.102,70.5264,1000001.02,not_checked,https://www.sec.gov/Archives/edgar/data/78239/000112329226001286/0001123292-26-001286-index.htm
-2026-09-11,2026-09-11,GLOO,"Gloo Holdings, Inc.",Gelsinger Patrick P,"See Remarks, Director",50000,3.3375,166875,not_checked,https://www.sec.gov/Archives/edgar/data/2069785/000131633126000012/0001316331-26-000012-index.htm
+2026-09-11,2026-09-11,PVH,Pvh Corp.,Larsson Stefan,"CEO, Director",14179.102,70.5264,1000001.02,not_checked,https://www.sec.gov/Archives/edgar/data/78239/000112329226001286/0001123292-26-001286-index.htm
+2026-09-11,2026-09-11,GLOO,"Gloo Holdings, Inc.",Gelsinger Patrick P,"Officer, Director",50000,3.3375,166875,not_checked,https://www.sec.gov/Archives/edgar/data/2069785/000131633126000012/0001316331-26-000012-index.htm
 2026-09-11,2026-09-10,OPFI,OppFi Inc.,Schwartz Todd G.,"CEO, Director, 10% owner",3350,7.5563,25313.6,not_checked,https://www.sec.gov/Archives/edgar/data/1818502/000090514826004141/0000905148-26-004141-index.htm
 2026-09-11,2026-09-09,TYRA,"Tyra Biosciences, Inc.",Verjee Rehan,Director,971.8943,20.5784,20000.03,not_checked,https://www.sec.gov/Archives/edgar/data/1863127/000119312526389333/0001193125-26-389333-index.htm
 2026-09-11,2026-09-02,PLMR,"Palomar Holdings, Inc.",Bradley Daryl,Director,1.023,131.96,135,not_checked,https://www.sec.gov/Archives/edgar/data/1761312/000121465926011614/0001214659-26-011614-index.htm
@@ -157,6 +157,6 @@ filing_date,trade_date,ticker,issuer,insider,role,shares,price,value_usd,plan_10
 2026-09-08,2026-09-04,TSN,"Tyson Foods, Inc.",Schomburger Jeffrey K,"CEO, Director",19450,51.497,1001616.65,not_checked,https://www.sec.gov/Archives/edgar/data/100493/000162828026060888/0001628280-26-060888-index.htm
 2026-09-08,2026-09-04,NTST,NETSTREIT Corp.,Donlan Daniel P,CFO,1200,20.12,24144,not_checked,https://www.sec.gov/Archives/edgar/data/1798100/000162828026060814/0001628280-26-060814-index.htm
 2026-09-08,2026-08-27,NMTC,NEUROONE MEDICAL TECHNOLOGIES Corp,Wambeke David J.,Chief Business Officer,33333,2.01,66999.33,not_checked,https://www.sec.gov/Archives/edgar/data/1500198/000197179826000005/0001971798-26-000005-index.htm
-2026-09-08,2026-09-03,OBIO,"Orchestra BioMed Holdings, Inc.",Hochman David P,"See Remarks, Director",10000,4.79,47900,not_checked,https://www.sec.gov/Archives/edgar/data/1814114/000110465926105690/0001104659-26-105690-index.htm
-2026-09-08,2026-09-04,UBER,"Uber Technologies, Inc",Macdonald Andrew,See Remarks,15675,76.4425,1198236.19,not_checked,https://www.sec.gov/Archives/edgar/data/1543151/000207176126000011/0002071761-26-000011-index.htm
-2026-09-08,2026-09-04,UBER,"Uber Technologies, Inc",Macdonald Andrew,See Remarks,54325,75.6526,4109827.5,not_checked,https://www.sec.gov/Archives/edgar/data/1543151/000207176126000011/0002071761-26-000011-index.htm
+2026-09-08,2026-09-03,OBIO,"Orchestra BioMed Holdings, Inc.",Hochman David P,"Officer, Director",10000,4.79,47900,not_checked,https://www.sec.gov/Archives/edgar/data/1814114/000110465926105690/0001104659-26-105690-index.htm
+2026-09-08,2026-09-04,UBER,"Uber Technologies, Inc",Macdonald Andrew,Officer,15675,76.4425,1198236.19,not_checked,https://www.sec.gov/Archives/edgar/data/1543151/000207176126000011/0002071761-26-000011-index.htm
+2026-09-08,2026-09-04,UBER,"Uber Technologies, Inc",Macdonald Andrew,Officer,54325,75.6526,4109827.5,not_checked,https://www.sec.gov/Archives/edgar/data/1543151/000207176126000011/0002071761-26-000011-index.htm
