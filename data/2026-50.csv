@@ -99,6 +99,7 @@ filing_date,trade_date,ticker,issuer,insider,role,shares,price,value_usd,plan_10
 2026-12-09,2026-12-08,NRXP,"NRX Pharmaceuticals, Inc.",Javitt Jonathan C,"CEO, Director",28240,1.7996,50820.7,not_checked,https://www.sec.gov/Archives/edgar/data/1719406/000143774926039260/0001437749-26-039260-index.htm
 2026-12-09,2026-12-08,CVV,Cvd Equipment Corp,Africk Andrew,"Director, 10% owner",18350,4.63,84960.5,not_checked,https://www.sec.gov/Archives/edgar/data/766792/000076679226000016/0000766792-26-000016-index.htm
 2026-12-09,2026-12-07,CVV,Cvd Equipment Corp,Africk Andrew,"Director, 10% owner",72517,4.4,319074.8,not_checked,https://www.sec.gov/Archives/edgar/data/766792/000076679226000016/0000766792-26-000016-index.htm
+2026-12-09,2026-12-08,DEI,Douglas Emmett Inc,Panzer Kenneth M,"President and COO, Director",109500,9.13,999735,not_checked,https://www.sec.gov/Archives/edgar/data/1364250/000137840426000005/0001378404-26-000005-index.htm
 2026-12-09,2026-12-08,DEI,Douglas Emmett Inc,Kaplan Jordan L,"CEO, Director",109500,9.13,999735,not_checked,https://www.sec.gov/Archives/edgar/data/1364250/000137840526000007/0001378405-26-000007-index.htm
 2026-12-09,2026-12-08,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Director, 10% owner",200,135.0552,27011.04,checked,https://www.sec.gov/Archives/edgar/data/1650372/000166612026000051/0001666120-26-000051-index.htm
 2026-12-09,2026-12-08,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Director, 10% owner",2686,141.6136,380374.13,checked,https://www.sec.gov/Archives/edgar/data/1650372/000166612026000051/0001666120-26-000051-index.htm
@@ -113,9 +114,9 @@ filing_date,trade_date,ticker,issuer,insider,role,shares,price,value_usd,plan_10
 2026-12-09,2026-12-08,BBW,Build-a-Bear Workshop Inc,Hurt J. Christopher,CEO,12000,20.2807,243368.4,not_checked,https://www.sec.gov/Archives/edgar/data/1113809/000123511026000068/0001235110-26-000068-index.htm
 2026-12-09,2026-12-08,LUMN,"Lumen Technologies, Inc.",Johnson Kathleen E,"CEO, Director",52800,3.8108,201210.24,not_checked,https://www.sec.gov/Archives/edgar/data/18926/000183126926000005/0001831269-26-000005-index.htm
 2026-12-09,2026-12-07,OPAL,OPAL Fuels Inc.,Comora Adam,CEO,30000,0.87,26100,not_checked,https://www.sec.gov/Archives/edgar/data/1842279/000162828026078031/0001628280-26-078031-index.htm
-2026-12-09,2026-12-07,FRHC,Freedom Holding Corp.,Lukyanov Sergey,*See Remarks,3050,139.63,425871.5,not_checked,https://www.sec.gov/Archives/edgar/data/924805/000092963826004586/0000929638-26-004586-index.htm
-2026-12-09,2026-12-07,FRHC,Freedom Holding Corp.,Lukyanov Sergey,*See Remarks,1150,138.86,159689,not_checked,https://www.sec.gov/Archives/edgar/data/924805/000092963826004586/0000929638-26-004586-index.htm
-2026-12-09,2026-12-07,FRHC,Freedom Holding Corp.,Lukyanov Sergey,*See Remarks,4800,135.83,651984,not_checked,https://www.sec.gov/Archives/edgar/data/924805/000092963826004586/0000929638-26-004586-index.htm
+2026-12-09,2026-12-07,FRHC,Freedom Holding Corp.,Lukyanov Sergey,Officer,3050,139.63,425871.5,not_checked,https://www.sec.gov/Archives/edgar/data/924805/000092963826004586/0000929638-26-004586-index.htm
+2026-12-09,2026-12-07,FRHC,Freedom Holding Corp.,Lukyanov Sergey,Officer,1150,138.86,159689,not_checked,https://www.sec.gov/Archives/edgar/data/924805/000092963826004586/0000929638-26-004586-index.htm
+2026-12-09,2026-12-07,FRHC,Freedom Holding Corp.,Lukyanov Sergey,Officer,4800,135.83,651984,not_checked,https://www.sec.gov/Archives/edgar/data/924805/000092963826004586/0000929638-26-004586-index.htm
 2026-12-09,2026-12-08,OWLS,Obook Holdings Inc.,Wang Chun Kai,"CEO, Director",2760,1.4765,4075.14,not_checked,https://www.sec.gov/Archives/edgar/data/2025416/000210933726000025/0002109337-26-000025-index.htm
 2026-12-09,2026-12-08,BHVN,Biohaven Ltd.,Yetimoglu John,Director,750000,14.6235,10967625,not_checked,https://www.sec.gov/Archives/edgar/data/1935979/000215050626000009/0002150506-26-000009-index.htm
 2026-12-09,2026-12-08,YSG,Yatsen Holding Ltd,Yang Donghao,"CFO, Director",615660,0.1232,75849.31,not_checked,https://www.sec.gov/Archives/edgar/data/1819580/000119312526491524/0001193125-26-491524-index.htm
